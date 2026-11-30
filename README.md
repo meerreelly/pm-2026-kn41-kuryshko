@@ -15,7 +15,7 @@
 | Трекер | [Jira — Planning Poker — PM Course (PPKR)](https://merelydashboard.atlassian.net/jira/software/projects/PPKR/summary) |
 | Дошка | [Scrum-дошка PPKR](https://merelydashboard.atlassian.net/jira/software/projects/PPKR/boards/34) |
 | Валюта проєкту | UAH, гривня |
-| Contingency, % | 6,3 (57 427,02 грн) |
+| Contingency, % | 6,32 (57 576 грн) |
 
 Доступ до Jira для викладача:
 
